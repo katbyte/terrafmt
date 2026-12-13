@@ -1,3 +1,7 @@
+## Unreleased
+
+- **Built with Go 1.27.5, which closes a hole that let a forged certificate pass as real.**
+
 ## v1.0.1 (2026-09-05)
 
 - sign and attest release artifacts ([#116](https://github.com/katbyte/terrafmt/issues/116))

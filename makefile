@@ -15,10 +15,10 @@ GOLANGCI_LINT=$(TOOLS_BIN)/golangci-lint
 # non-Go tools also live in .tools/bin at pinned versions, but the pins are here (dependabot
 # cannot bump them): shellcheck, typos and zizmor are static binaries downloaded from their github releases,
 # yamllint is python installed into a repo-local venv. all rebuild when this makefile changes.
-SHELLCHECK_VERSION=v0.11.0
-TYPOS_VERSION=v1.50.1
+SHELLCHECK_VERSION=v0.12.0
+TYPOS_VERSION=v1.53.0
 YAMLLINT_VERSION=1.38.0
-ZIZMOR_VERSION=v1.30.1
+ZIZMOR_VERSION=v1.33.1
 SHELLCHECK=$(TOOLS_BIN)/shellcheck
 TYPOS=$(TOOLS_BIN)/typos
 YAMLLINT=$(TOOLS_BIN)/yamllint
